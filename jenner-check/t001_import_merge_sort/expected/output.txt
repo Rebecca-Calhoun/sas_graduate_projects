@@ -1,0 +1,119 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: NFL
+Observations:  18
+Variables:     9
+
+Variables (in alphabetical order):
+
+  #  Variable               Type    Len  Format    Label
+---  ---------------------  ----  -----  --------  -----
+  1  championship_win        Num      8            
+  2  def_pass_int_made       Num      8            
+  3  def_sacks               Num      8            
+  4  made_playoffs           Num      8            
+  5  normalized_power_rank   Num      8  BEST12.6  
+  6  off_int                 Num      8            
+  7  off_pass_td             Num      8            
+  8  Season                  Num      8            
+  9  Team                   Char      7            
+
+-------------------------------------------------------------------------------
+
+
+  Obs     Team  Season  off_pass_td  off_int  def_sacks  def_pass_int_made  made_playoffs  championship_win  normalized_power_rank
+-----  -------  ------  -----------  -------  ---------  -----------------  -------------  ----------------  ---------------------
+    1  Chiefs     2022          114       71        343                135              1                 0               0.066667
+    2  Chiefs     2023          290      367        271                 58              0                 0               0.111111
+    3  Chiefs     2024          270      310        229                 67              1                 1               0.032258
+    4  Eagles     2022            1      199        125                 41              0                 0               0.142857
+    5  Eagles     2023          107      367        179                107              0                 0                  0.125
+    6  Eagles     2024           55      305        263                215              1                 1               0.076923
+    7  49ers      2022           75      335        356                266              1                 0                0.03125
+    8  49ers      2023          370       84        346                386              0                 0               0.043478
+    9  49ers      2024          331      174        339                249              1                 1               0.083333
+   10  Ravens     2022          301      389        135                 76              1                 0               0.066667
+   11  Ravens     2023           58      278         45                295              1                 0               0.071429
+   12  Ravens     2024          357      248        197                136              0                 0                    0.2
+   13  Bills      2022          354      203        353                210              1                 0                   0.25
+   14  Bills      2023          117      310        241                173              1                 0               0.142857
+   15  Bills      2024          343      380        215                289              1                 0                    0.5
+   16  Cowboys    2022           55      251        147                 48              0                 0               0.035714
+   17  Cowboys    2023          329      285        154                386              1                 0               0.038462
+   18  Cowboys    2024          160      294        321                372              1                 0               0.166667
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: NFL_merge
+Observations:  18
+Variables:     14
+
+Variables (in alphabetical order):
+
+  #  Variable               Type    Len  Format    Label
+---  ---------------------  ----  -----  --------  -----
+  1  championship_win        Num      8            
+  2  City                   Char     20            
+  3  Conference             Char     10            
+  4  Conference_Region      Char      5            
+  5  Conference_Type        Char      3            
+  6  def_pass_int_made       Num      8            
+  7  def_sacks               Num      8            
+  8  made_playoffs           Num      8            
+  9  normalized_power_rank   Num      8  BEST12.6  
+ 10  off_int                 Num      8            
+ 11  off_pass_td             Num      8            
+ 12  Season                  Num      8            
+ 13  State                  Char      6            
+ 14  Team                   Char      7            
+
+-------------------------------------------------------------------------------
+
+
+  Obs     Team  Season  off_pass_td  off_int  def_sacks  def_pass_int_made  made_playoffs  championship_win  normalized_power_rank           City  State  Conference  Conference_Type  Conference_Region
+-----  -------  ------  -----------  -------  ---------  -----------------  -------------  ----------------  ---------------------  -------------  -----  ----------  ---------------  -----------------
+    1  49ers      2022           75      335        356                266              1                 0                0.03125  San_Francisco  CA     NFC_West    NFC              West
+    2  49ers      2023          370       84        346                386              0                 0               0.043478  San_Francisco  CA     NFC_West    NFC              West
+    3  49ers      2024          331      174        339                249              1                 1               0.083333  San_Francisco  CA     NFC_West    NFC              West
+    4  Bills      2022          354      203        353                210              1                 0                   0.25  Buffalo        NY     AFC_East    AFC              East
+    5  Bills      2023          117      310        241                173              1                 0               0.142857  Buffalo        NY     AFC_East    AFC              East
+    6  Bills      2024          343      380        215                289              1                 0                    0.5  Buffalo        NY     AFC_East    AFC              East
+    7  Chiefs     2022          114       71        343                135              1                 0               0.066667  Kansas_City    MO     AFC_West    AFC              West
+    8  Chiefs     2023          290      367        271                 58              0                 0               0.111111  Kansas_City    MO     AFC_West    AFC              West
+    9  Chiefs     2024          270      310        229                 67              1                 1               0.032258  Kansas_City    MO     AFC_West    AFC              West
+   10  Cowboys    2022           55      251        147                 48              0                 0               0.035714  Dallas         TX     NFC_East    NFC              East
+   11  Cowboys    2023          329      285        154                386              1                 0               0.038462  Dallas         TX     NFC_East    NFC              East
+   12  Cowboys    2024          160      294        321                372              1                 0               0.166667  Dallas         TX     NFC_East    NFC              East
+   13  Eagles     2022            1      199        125                 41              0                 0               0.142857  Philadelphia   PA     NFC_East    NFC              East
+   14  Eagles     2023          107      367        179                107              0                 0                  0.125  Philadelphia   PA     NFC_East    NFC              East
+   15  Eagles     2024           55      305        263                215              1                 1               0.076923  Philadelphia   PA     NFC_East    NFC              East
+   16  Ravens     2022          301      389        135                 76              1                 0               0.066667  Baltimore      MD     AFC_North   AFC              North
+   17  Ravens     2023           58      278         45                295              1                 0               0.071429  Baltimore      MD     AFC_North   AFC              North
+   18  Ravens     2024          357      248        197                136              0                 0                    0.2  Baltimore      MD     AFC_North   AFC              North
+
+                                            NFL_merge sorted by Team Season
+
+  Obs     Team  Season  off_pass_td  off_int  def_sacks  def_pass_int_made  made_playoffs  championship_win  normalized_power_rank           City  State  Conference  Conference_Type  Conference_Region
+    1  49ers      2022           75      335        356                266              1                 0                0.03125  San_Francisco  CA     NFC_West    NFC              West
+    2  49ers      2023          370       84        346                386              0                 0               0.043478  San_Francisco  CA     NFC_West    NFC              West
+    3  49ers      2024          331      174        339                249              1                 1               0.083333  San_Francisco  CA     NFC_West    NFC              West
+    4  Bills      2022          354      203        353                210              1                 0                   0.25  Buffalo        NY     AFC_East    AFC              East
+    5  Bills      2023          117      310        241                173              1                 0               0.142857  Buffalo        NY     AFC_East    AFC              East
+    6  Bills      2024          343      380        215                289              1                 0                    0.5  Buffalo        NY     AFC_East    AFC              East
+    7  Chiefs     2022          114       71        343                135              1                 0               0.066667  Kansas_City    MO     AFC_West    AFC              West
+    8  Chiefs     2023          290      367        271                 58              0                 0               0.111111  Kansas_City    MO     AFC_West    AFC              West
+    9  Chiefs     2024          270      310        229                 67              1                 1               0.032258  Kansas_City    MO     AFC_West    AFC              West
+   10  Cowboys    2022           55      251        147                 48              0                 0               0.035714  Dallas         TX     NFC_East    NFC              East
+   11  Cowboys    2023          329      285        154                386              1                 0               0.038462  Dallas         TX     NFC_East    NFC              East
+   12  Cowboys    2024          160      294        321                372              1                 0               0.166667  Dallas         TX     NFC_East    NFC              East
+   13  Eagles     2022            1      199        125                 41              0                 0               0.142857  Philadelphia   PA     NFC_East    NFC              East
+   14  Eagles     2023          107      367        179                107              0                 0                  0.125  Philadelphia   PA     NFC_East    NFC              East
+   15  Eagles     2024           55      305        263                215              1                 1               0.076923  Philadelphia   PA     NFC_East    NFC              East
+   16  Ravens     2022          301      389        135                 76              1                 0               0.066667  Baltimore      MD     AFC_North   AFC              North
+   17  Ravens     2023           58      278         45                295              1                 0               0.071429  Baltimore      MD     AFC_North   AFC              North
+   18  Ravens     2024          357      248        197                136              0                 0                    0.2  Baltimore      MD     AFC_North   AFC              North
+

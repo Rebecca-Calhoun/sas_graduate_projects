@@ -1,0 +1,34 @@
+                    The CORR Procedure
+          6 Variables:    normalized_power_rank   lag_def_fum_td   lag_off_3rd_md   lag_def_pass_td_allowed   lag_def_fum_recovered   lag_def_rush_40plus_allowed
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+normalized_power_rank              18    0.12137    0.11309     2.18467   0.03125    0.50000
+lag_def_fum_td                     12  213.50000  125.53486  2562.00000  67.00000  397.00000
+lag_off_3rd_md                     12  162.83333  134.03177  1954.00000  13.00000  354.00000
+lag_def_pass_td_allowed            12  176.25000  130.74342  2115.00000   9.00000  384.00000
+lag_def_fum_recovered              12  178.33333  119.52811  2140.00000  20.00000  382.00000
+lag_def_rush_40plus_allowed        12  156.16667  112.58438  1874.00000  29.00000  303.00000
+   Pearson Correlation Coefficients
+          Prob > |r| under H0: Rho=0
+          Number of Observations
+            normalized_power_rank  lag_def_fum_td  lag_off_3rd_md  lag_def_pass_td_allowed  lag_def_fum_recovered  lag_def_rush_40plus_allowed
+--------  --------  --------  --------  --------  --------  --------
+normalized_power_rank   1.00000  -0.03289  -0.17192   0.48930  -0.08274   0.38974
+              .       0.9192    0.5931    0.1064    0.7982    0.2104
+                18        12        12        12        12        12
+lag_def_fum_td  -0.03289   1.00000   0.19757  -0.46552   0.30189   0.27082
+            0.9192      .       0.5382    0.1272    0.3402    0.3946
+                12        12        12        12        12        12
+lag_off_3rd_md  -0.17192   0.19757   1.00000   0.17492  -0.11353   0.13070
+            0.5931    0.5382      .       0.5866    0.7254    0.6856
+                12        12        12        12        12        12
+lag_def_pass_td_allowed   0.48930  -0.46552   0.17492   1.00000  -0.03124  -0.01673
+            0.1064    0.1272    0.5866      .       0.9232    0.9588
+                12        12        12        12        12        12
+lag_def_fum_recovered  -0.08274   0.30189  -0.11353  -0.03124   1.00000  -0.26888
+            0.7982    0.3402    0.7254    0.9232      .       0.3981
+                12        12        12        12        12        12
+lag_def_rush_40plus_allowed   0.38974   0.27082   0.13070  -0.01673  -0.26888   1.00000
+            0.2104    0.3946    0.6856    0.9588    0.3981      .
+                12        12        12        12        12        12

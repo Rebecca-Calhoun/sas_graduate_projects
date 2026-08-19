@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_lag_datalines_standalone",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Self-contained variant of the author's array-lag DATA step + stepwise PROC LOGISTIC, built entirely from inline DATALINES (4 teams x 3 seasons, 12 rows) instead of the ./input/NFL_mock.csv used by the other bundles. This is the bundle the PR body's /v1/quick curl example runs directly, since /v1/quick posts only the script text with no file upload."
+}

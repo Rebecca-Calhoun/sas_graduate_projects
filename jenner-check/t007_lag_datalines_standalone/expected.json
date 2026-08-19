@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T07:05:00Z",
+  "_captured_run_id": "r_d3e3148957c944669670b49738ce858f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote NFL_merge (12 rows, 8 columns).",
+    "NOTE: Wrote NFL_lag (12 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 12 variables",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-19T07:35:00Z",
+  "_captured_run_id": "r_77b96b6543ce427194734f98a89ddfb5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset residuals_data written with 18 observations.",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote flagged_residuals (18 rows, 22 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

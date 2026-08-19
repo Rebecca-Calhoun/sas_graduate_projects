@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic_stepwise",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Covers the first PROC LOGISTIC block (stepwise selection). Preserves the author's exact PROC LOGISTIC shape -- descending, class Team Conference_Type / param=ref, selection=stepwise slentry=0.3 slstay=0.3 -- but trims the 91-variable lag_* predictor list to 7 representative lag_* variables (same array-lag technique, smaller array) so the predictor-to-observation ratio is workable against the 18-row mock sample instead of the real 224-row dataset. Self-contained inline DATALINES stand in for the original PROC IMPORT of NFL_new.csv."
+}

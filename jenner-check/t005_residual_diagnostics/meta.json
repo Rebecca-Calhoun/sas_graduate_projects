@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_residual_diagnostics",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Covers the author's residual-diagnostics chain byte-for-byte: OUTPUT statement (pred=/resdev=/reschi=), PROC UNIVARIATE with HISTOGRAM, four PROC SGPLOT calls (scatter+refline x2, histogram+density x2, including the author's literal color=BIOY), PROC MEANS, a flagging DATA step, and PROC FREQ. The original block fits with /firth; this bundle uses the unpenalized fit (the same PROC LOGISTIC technique used earlier in Super_Bowl.sas's stepwise block) because /firth combined with an OUTPUT statement currently returns all-missing OUTPUT columns on the live API -- tracked separately, not part of this PR. Self-contained inline DATALINES stand in for the original PROC IMPORT of NFL_new.csv."
+}

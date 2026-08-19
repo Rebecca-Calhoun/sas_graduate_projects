@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T07:15:00Z",
+  "_captured_run_id": "r_cd438272dd81437492e06b1b13c34f67",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Imported 18 rows from REFFILE.",
+    "NOTE: PROC CONTENTS completed: 18 observations, 9 variables",
+    "NOTE: Wrote conferences (6 rows, 6 columns).",
+    "NOTE: Wrote NFL_merge (18 rows, 14 columns).",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

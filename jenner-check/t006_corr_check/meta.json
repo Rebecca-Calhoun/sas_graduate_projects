@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_corr_check",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Covers the author's PROC CORR multicollinearity check on the final lag_* predictor set (byte-identical VAR list and the 'none extremely corr, leave as is' comment), run against a self-contained inline dataset via the same array-lag DATA step used in the other bundles. Self-contained inline DATALINES stand in for the original PROC IMPORT of NFL_new.csv."
+}

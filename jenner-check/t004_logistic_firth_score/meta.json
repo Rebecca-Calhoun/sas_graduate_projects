@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_logistic_firth_score",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Covers the author's final Firth-corrected PROC LOGISTIC + SCORE block -- same predictor list (normalized_power_rank, lag_def_fum_td, lag_off_3rd_md, lag_def_pass_td_allowed, lag_def_fum_recovered, lag_def_rush_40plus_allowed), /firth option, and the priorevent=0.0625 scoring comment, byte-identical to the original -- run against a self-contained 18-row inline dataset and scoring the 2024 in-sample season (original scores an out-of-sample 2025 season not present in this small mock). Self-contained inline DATALINES stand in for the original PROC IMPORT of NFL_new.csv / Conferences.xlsx."
+}

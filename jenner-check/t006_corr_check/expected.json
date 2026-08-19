@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-19T07:40:00Z",
+  "_captured_run_id": "r_8aa09a5d8fba45f2850e3c75e3964d4b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote NFL_lag (18 rows, 13 columns).",
+    "NOTE: PROC CORR data=NFL_lag"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

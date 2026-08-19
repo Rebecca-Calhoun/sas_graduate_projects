@@ -1,0 +1,85 @@
+
+  Obs    Team  Season  off_pass_td  off_int  def_sacks  def_int_made  championship_win  normalized_power_rank  lag_off_pass_td  lag_off_int  lag_def_sacks  lag_def_int_made
+-----  ------  ------  -----------  -------  ---------  ------------  ----------------  ---------------------  ---------------  -----------  -------------  ----------------
+    1  49ers     2022           30        9         42            13                 0                 0.1875                .            .              .                 .
+    2  49ers     2023           28        8         40            11                 0                0.15625               13           28              8                40
+    3  49ers     2024           32        6         39            12                 1                0.09375               11           32              6                39
+    4  Chiefs    2022           27       10         45            12                 0                0.15625                .            .              .                 .
+    5  Chiefs    2023           31        9         41            14                 0                0.09375               12           31              9                41
+    6  Chiefs    2024           33        8         48            15                 1                0.03125               14           33              8                48
+    7  Eagles    2022           29       11         38            10                 0                0.21875                .            .              .                 .
+    8  Eagles    2023           26       12         35             9                 0                0.28125               10           26             12                35
+    9  Eagles    2024           35        7         44            16                 1                 0.0625                9           35              7                44
+   10  Ravens    2022           22       13         36             8                 0                 0.3125                .            .              .                 .
+   11  Ravens    2023           24       10         33             9                 0                0.34375                8           24             10                33
+   12  Ravens    2024           27        9         37            10                 0                   0.25                9           27              9                37
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.NFL_LAG    
+Response Variable          championship_win
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+                Response Profile                
+  Probability modeled is championship_win='1'   
+
+Ordered Value  championship_win  Total Frequency
+-------------  ----------------  ---------------
+            1  0                               9
+            2  1                               3
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC           8.653
+-2 Log L      4.653
+SC            9.623
+
+                       Analysis of Maximum Likelihood Estimates                       
+
+Parameter                    DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------------------  --------  --------  --------------  ---------------  ----------
+Intercept                     1    2.8502          2.1419           1.7708      0.1833
+normalized_power_rank         1  -28.4587         17.6233           2.6077      0.1063
+
+                      Odds Ratio Estimates                       
+
+                                       95% Wald Confidence Limits
+Effect                 Point Estimate                            
+---------------------  --------------  ------------  ------------
+normalized_power_rank          <0.001        <0.001       438.036
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      96.3  Somers' D     0.963
+Percent Discordant       0.0  Gamma         1.000
+Percent Tied             3.7  Tau-a         0.394
+Pairs                     27  c             0.981
+
+            Summary of Stepwise Selection            
+
+    Step  Effect    Variable               Pr > ChiSq
+--------  --------  ---------------------  ----------
+       1  Entered   normalized_power_rank      0.9306
+
+ Variables Selected  
+
+Variable             
+---------------------
+normalized_power_rank
+

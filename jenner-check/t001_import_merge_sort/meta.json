@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_merge_sort",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Covers the PROC IMPORT (csv) + merge + sort stage of Super_Bowl.sas. Original reads NFL_new.csv and Conferences.xlsx from a hardcoded /home/u63794279/sasuser.v94 path; adapted to a self-contained bundle: a DATA _null_ step writes a small 9-column mock CSV (18 rows, same shape as a slice of NFL_new.csv) to disk, which the author's exact PROC IMPORT then reads back, and inline datalines stand in for the small Conferences table (Team/City/State/Conference/Conference_Type/Conference_Region), preserving the author's exact PROC IMPORT -> PROC SORT x2 -> merge -> PROC SORT sequence."
+}

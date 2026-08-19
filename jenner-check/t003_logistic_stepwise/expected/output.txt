@@ -1,0 +1,59 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.NFL_LAG    
+Response Variable          championship_win
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        18
+Number of Observations Used        18
+
+                Response Profile                
+  Probability modeled is championship_win='1'   
+
+Ordered Value  championship_win  Total Frequency
+-------------  ----------------  ---------------
+            1  0                              15
+            2  1                               3
+
+                          Class Level Information                          
+
+                                           Design Variables
+Class            Value                                                     
+---------------  --------  --------  --------  --------  --------  --------
+Team             49ers            1         0         0         0         0
+                 Bills            0         1         0         0         0
+                 Chiefs           0         0         1         0         0
+                 Cowboys          0         0         0         1         0
+                 Eagles           0         0         0         0         1
+                 Ravens           0         0         0         0         0
+Conference_Type  AFC              1                                        
+                 NFC              0                                        
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                18.220                    18.220
+SC                 19.111                    19.111
+-2 Log L           16.220                    16.220
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -1.6094          0.6325           6.4757      0.0109
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant       0.0  Somers' D     0.000
+Percent Discordant       0.0  Gamma         0.000
+Percent Tied           100.0  Tau-a         0.000
+Pairs                     45  c             0.500
+

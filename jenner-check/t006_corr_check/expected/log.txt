@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA NFL_merge
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote NFL_merge (18 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=NFL_merge
+
+NOTE: Read 18 rows from NFL_merge.
+NOTE: Wrote NFL_merge (18 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA NFL_lag
+
+
+NOTE: Read 18 rows from NFL_merge.
+NOTE: Wrote NFL_lag (18 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=NFL_lag
+

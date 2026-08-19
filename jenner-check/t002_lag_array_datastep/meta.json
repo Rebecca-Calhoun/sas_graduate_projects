@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lag_array_datastep",
+  "source_file": "Super_Bowl.sas",
+  "source_blob_sha": "a3e5de41930b8bc82b586b0fdeb4ba5c0f6a8e6e",
+  "source_commit": "f31ff6b224f1493e5be1ca3f9949b41cf895bddf",
+  "notes": "Byte-for-byte copy of the author's lagged-feature DATA step (array orig_vars / array lag_vars / temp_vars, BY Team Season with first.Team gating) run against a self-contained inline dataset (18 rows = 6 teams x 3 seasons, all 91 columns the lag arrays reference) so the by-group lag logic has real multi-season history to lag across. The original PROC IMPORT from a hardcoded absolute path was replaced with an inline DATALINES block of the same shape."
+}

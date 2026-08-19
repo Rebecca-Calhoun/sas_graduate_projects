@@ -1,0 +1,87 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.NFL_LAG    
+Response Variable          championship_win
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+                Response Profile                
+  Probability modeled is championship_win='1'   
+
+Ordered Value  championship_win  Total Frequency
+-------------  ----------------  ---------------
+            1  0                              15
+            2  1                               3
+
+                          Class Level Information                          
+
+                                           Design Variables
+Class            Value                                                     
+---------------  --------  --------  --------  --------  --------  --------
+Team             49ers            1         0         0         0         0
+                 Bills            0         1         0         0         0
+                 Chiefs           0         0         1         0         0
+                 Cowboys          0         0         0         1         0
+                 Eagles           0         0         0         0         1
+                 Ravens           0         0         0         0         0
+Conference_Type  AFC              1                                        
+                 NFC              0                                        
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          24.293
+-2 Log L     10.293
+SC           27.687
+
+                          Analysis of Maximum Likelihood Estimates                          
+
+Parameter                          DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------------------------  --------  --------  --------------  ---------------  ----------
+Intercept                           1   -0.8313          2.2795           0.1330      0.7154
+normalized_power_rank               1   -4.7200          8.5769           0.3028      0.5821
+lag_def_fum_td                      1    0.0012          0.0083           0.0194      0.8892
+lag_off_3rd_md                      1    0.0023          0.0063           0.1331      0.7153
+lag_def_pass_td_allowed             1    0.0044          0.0083           0.2760      0.5993
+lag_def_fum_recovered               1   -0.0020          0.0077           0.0658      0.7975
+lag_def_rush_40plus_allowed         1   -0.0017          0.0077           0.0478      0.8270
+
+                         Odds Ratio Estimates                          
+
+                                             95% Wald Confidence Limits
+Effect                       Point Estimate                            
+---------------------------  --------------  ------------  ------------
+normalized_power_rank                 0.009        <0.001      >999.999
+lag_def_fum_td                        1.001         0.985         1.018
+lag_off_3rd_md                        1.002         0.990         1.015
+lag_def_pass_td_allowed               1.004         0.988         1.021
+lag_def_fum_recovered                 0.998         0.983         1.013
+lag_def_rush_40plus_allowed           0.998         0.983         1.014
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      81.5  Somers' D     0.630
+Percent Discordant      18.5  Gamma         0.630
+Percent Tied             0.0  Tau-a         0.258
+Pairs                     27  c             0.815
+
+
+  Obs     Team  Season  championship_win           P_1  Conference  Conference_Type  Conference_Region  preseaon_power_rank
+-----  -------  ------  ----------------  ------------  ----------  ---------------  -----------------  -------------------
+    1  49ers      2024                 1  0.7154659285  NFC_West    NFC              West                                12
+    2  Eagles     2024                 1  0.6043596711  NFC_East    NFC              East                                13
+    3  Ravens     2024                 0  0.4522932018  AFC_North   AFC              North                                5
+    4  Chiefs     2024                 1  0.3070759856  AFC_West    AFC              West                                31
+    5  Cowboys    2024                 0  0.2452518491  NFC_East    NFC              East                                 6
+    6  Bills      2024                 0  0.1119392824  AFC_East    AFC              East                                 2
+
